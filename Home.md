@@ -1,1 +1,1 @@
-Welcome to the label_images wiki!
+This is sample text
